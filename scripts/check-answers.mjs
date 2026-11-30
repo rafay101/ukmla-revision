@@ -19,7 +19,10 @@ for (const f of files) {
     if (!q.topic || !q.specialty || !q.ref) problem(f, i, "missing topic, specialty or ref");
     if (!Array.isArray(q.explain) || q.explain.length < 4) problem(f, i, "fewer than 4 explanation bullets");
     if (!Array.isArray(q.why) || q.why.length !== 5) problem(f, i, "why[] must have 5 entries");
-    else q.why.forEach((w, k) => { if (k !== q.answer && !w) problem(f, i, `no reason for wrong option ${"ABCDE"[k]}`); });
+    else {
+      q.why.forEach((w, k) => { if (k !== q.answer && !w) problem(f, i, `no reason for wrong option ${"ABCDE"[k]}`); });
+      if (q.why[q.answer]) problem(f, i, `why[] has text at the correct answer (${"ABCDE"[q.answer]}) - reasons are probably misaligned`);
+    }
     if (!q.key) problem(f, i, "missing key point");
     if (q.topic && q.stem.toLowerCase().includes(q.topic.toLowerCase()) && q.lead && /diagnosis/i.test(q.lead))
       problem(f, i, `stem names the diagnosis "${q.topic}"`);
