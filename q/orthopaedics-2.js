@@ -374,7 +374,7 @@ addBatch("Orthopaedics", [
     "Immobilisation doesn't reduce the subluxation."
   ],
   key:"Pulled elbow: a toddler pulled by the arm who won't use it, with no swelling. Reduce by hyperpronation or supination-flexion without an X-ray if the history is typical.",
-  ref:"RCEM / BSCOS guidance on pulled elbow (radial head subluxation)"
+  ref:"Paediatric emergency and orthopaedic practice; NICE CKS"
 },
 {
   topic:"Midshaft clavicle fracture: conservative management",
