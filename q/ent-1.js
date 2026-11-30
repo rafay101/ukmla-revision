@@ -12,11 +12,21 @@ addBatch("ENT", [
   ],
   answer:2,
   explain:[
-    "NICE NG91: AOM is usually self-limiting. Most children get better within about 3 days without antibiotics, and complications such as mastoiditis are rare.",
-    "Offer analgesia, then consider no antibiotic or a back-up prescription, to be used if there is no improvement after 3 days or she gets worse.",
-    "Antibiotics are more likely to help children with otorrhoea, and children under 2 with infection in both ears. Give an immediate antibiotic if the child is systemically very unwell or at high risk of complications. First line is amoxicillin for 5–7 days.",
-    "NICE says decongestants and antihistamines do not help."
+    "Diagnosis: acute ear pain and fever after a cold, with a red and bulging tympanic membrane (bulging is the most specific sign). This is acute otitis media (AOM). Causes include viruses and bacteria such as Streptococcus pneumoniae, Haemophilus influenzae and Moraxella catarrhalis.",
+    "NICE NG91: AOM usually gets better on its own within about 3 days, and occasionally lasts up to a week. Antibiotics make little difference to pain or how long symptoms last, but they cause side effects (diarrhoea, rash) and increase resistance.",
+    "Manage pain with regular paracetamol or ibuprofen at the right dose for her age. NICE also suggests anaesthetic–analgesic ear drops (phenazone with lidocaine) if the eardrum is intact and there is no discharge.",
+    "For a well child, offer no antibiotic or a back-up prescription. Tell parents to use it only if symptoms have not improved after 3 days or are getting worse at any point.",
+    "Give an immediate antibiotic if the child is systemically very unwell, has signs of a serious illness or complication, or has a high-risk condition. Consider one in children under 2 with infection in both ears, and in any child with ear discharge. First line is amoxicillin for 5–7 days, or clarithromycin or erythromycin if allergic.",
+    "Safety-net advice: return urgently with swelling or tenderness behind the ear, neck stiffness, drowsiness, or symptoms that are not settling."
   ],
+  why:[
+    "She is well, over 2, has one ear affected and no discharge, so an immediate antibiotic brings side effects with little benefit. Amoxicillin would be the drug of choice if one is needed.",
+    "Co-amoxiclav is second line, used when amoxicillin has not worked after at least 2–3 days. It is never the starting choice for uncomplicated AOM.",
+    "",
+    "NICE specifically says not to use decongestants or antihistamines in AOM. They have no benefit and can cause drowsiness or irritability.",
+    "Uncomplicated AOM is managed in primary care. Refer only for complications such as mastoiditis, or for frequent recurrent infections."
+  ],
+  key:"For AOM in a well child, give pain relief plus no antibiotic or a back-up prescription. Give amoxicillin straight away only if the child is systemically unwell or high-risk, and consider it if under 2 with both ears affected or if there is discharge.",
   ref:"NICE NG91 Otitis media (acute): antimicrobial prescribing"
 },
 {
@@ -32,11 +42,21 @@ addBatch("ENT", [
   ],
   answer:4,
   explain:[
-    "This is otitis media with effusion (glue ear): a painless middle-ear effusion with conductive hearing loss, and the most common cause of hearing impairment in children.",
-    "Most cases resolve on their own, so standard management is active observation (watchful waiting) for 3 months with repeat audiology. NICE NG233 kept this 3-month period.",
-    "Grommets (or hearing aids) are considered if bilateral OME persists with hearing loss that is affecting speech, learning or behaviour. Children with Down's syndrome or cleft palate are managed differently, and often earlier.",
-    "Antibiotics, steroids, antihistamines and decongestants are not recommended for OME."
+    "Diagnosis: otitis media with effusion (glue ear) is fluid in the middle ear without acute infection. It causes painless conductive hearing loss and is the most common cause of hearing impairment in children. It peaks at age 2–5 and is linked to Eustachian tube dysfunction after colds.",
+    "Signs: a dull, retracted eardrum, sometimes with an air–fluid level or bubbles, and reduced movement. A flat (type B) tympanogram confirms fluid and immobility. Typical problems are not hearing at nursery, turning the TV up, speech delay and behaviour changes.",
+    "Most effusions clear on their own within 3 months. NICE recommends 3 months of active observation, with a hearing test at the start and again at the end. Autoinflation (blowing up a balloon through the nose) can be tried during this time if the child is old enough to manage it.",
+    "If both ears are still affected after 3 months, with significant hearing loss (typically 25–30 dB HL or worse in the better ear) or effects on speech, learning or behaviour, offer grommets (ventilation tubes) or hearing aids.",
+    "Children with Down's syndrome or cleft palate follow a specialist pathway. Hearing aids are usually preferred in Down's syndrome because grommets are harder to place and come out more often.",
+    "Refer sooner if the child has another developmental problem or the hearing loss is severe."
   ],
+  why:[
+    "Antibiotics may shorten an effusion slightly but have no lasting benefit and cause side effects. NICE says do not use them for OME.",
+    "Grommets are considered only once bilateral OME with hearing loss has lasted 3 months. Most effusions clear before then.",
+    "Intranasal steroids do not help OME and are not recommended.",
+    "Antihistamines and decongestants have no proven benefit in OME and are not recommended.",
+    ""
+  ],
+  key:"Glue ear: watch for 3 months with hearing tests at the start and end. Grommets or hearing aids are only for OME in both ears with hearing loss that persists after this.",
   ref:"NICE NG233 Otitis media with effusion in under 12s (2023)"
 },
 {
@@ -52,15 +72,25 @@ addBatch("ENT", [
   ],
   answer:0,
   explain:[
-    "Acute otitis externa: tragal or pinna tenderness and a red, swollen canal with debris. It is usually caused by Pseudomonas aeruginosa or Staphylococcus aureus, with swimming as a classic risk factor.",
-    "Treat with topical drops, such as an antibiotic–steroid combination or acetic acid for mild cases, plus analgesia. Keep the ear dry and avoid cotton buds.",
-    "Oral antibiotics are not routinely needed. Reserve them for spreading cellulitis or systemic illness.",
-    "Refer if the canal is too swollen for drops (a wick may be needed), if it doesn't respond to treatment, or if malignant otitis externa is suspected."
+    "Diagnosis: acute otitis externa is inflammation of the skin of the ear canal. Pain on moving the pinna or pressing the tragus is the key sign, as it does not happen with middle ear infection. Risk factors are swimming ('swimmer's ear'), cotton buds, eczema and hearing aids.",
+    "Common causes are Pseudomonas aeruginosa and Staphylococcus aureus. Fungal infection (Aspergillus, Candida) is more likely after prolonged antibiotic drops, and shows white or black fluffy debris.",
+    "NICE CKS: for mild cases, use acetic acid 2% spray. For moderate cases, use antibiotic drops with or without a steroid (e.g. neomycin with dexamethasone, or ciprofloxacin) for 7 days, up to 14 if needed. Avoid aminoglycoside drops if the eardrum may be perforated; use a quinolone instead.",
+    "Also give analgesia, keep the ear dry (earplugs or cotton wool with Vaseline when showering, no swimming until it settles), and stop using cotton buds.",
+    "If the canal is too swollen for drops to get in, ENT can insert a wick. Debris blocking the canal is cleared by dry mopping or microsuction, not syringing.",
+    "Red flags: severe pain, especially at night, in an older person with diabetes or immunosuppression, or granulation tissue in the canal. These suggest necrotising (malignant) otitis externa, which needs same-day ENT."
   ],
-  ref:"NICE CKS Otitis externa; local ENT pathways"
+  why:[
+    "",
+    "Oral antibiotics are only needed if cellulitis spreads beyond the ear canal or she is systemically unwell. Drops deliver much higher drug levels to the canal.",
+    "Amoxicillin does not cover Pseudomonas, the commonest cause, and oral treatment is not needed.",
+    "Irrigating an inflamed canal is painful and can spread infection. Debris should be removed by dry mopping or microsuction.",
+    "Uncomplicated otitis externa is managed in primary care. Refer for a blocked canal needing a wick, failure to improve, or suspected necrotising otitis externa."
+  ],
+  key:"Pain on moving the tragus or pinna means otitis externa. Treat with topical drops and keep the ear dry. Severe night pain in an older person with diabetes suggests necrotising otitis externa, which needs same-day ENT.",
+  ref:"NICE CKS Otitis externa"
 },
 {
-  topic:"Malignant otitis externa",
+  topic:"Necrotising otitis externa",
   stem:"A 72-year-old man with poorly controlled type 2 diabetes has had 5 weeks of severe left ear pain that keeps him awake at night, with offensive discharge. Two courses of topical drops have not helped. On examination there is granulation tissue on the floor of the ear canal, and he has new weakness of the left side of his face.",
   lead:"What is the most appropriate next step?",
   options:[
@@ -72,12 +102,22 @@ addBatch("ENT", [
   ],
   answer:3,
   explain:[
-    "Malignant (necrotising) otitis externa is osteomyelitis of the temporal bone and skull base. It typically affects older people with diabetes or immunosuppression and is usually caused by Pseudomonas aeruginosa.",
-    "Red flags: pain out of proportion to the findings, worse at night, granulation tissue at the bony–cartilaginous junction, and cranial nerve palsies (VII first, then IX–XII).",
-    "Management is emergency ENT admission, prolonged IV antipseudomonal antibiotics (e.g. ciprofloxacin or ceftazidime per local policy), CT/MRI of the skull base and tight glucose control.",
-    "The facial palsy here is a complication, not Bell's palsy."
+    "Diagnosis: necrotising (malignant) otitis externa is osteomyelitis of the temporal bone and skull base. It starts in the ear canal and spreads into bone, usually caused by Pseudomonas aeruginosa.",
+    "It typically affects older people with diabetes or immunosuppression. Clues are pain out of proportion to the findings, pain worse at night, failure of topical treatment, and granulation tissue on the floor of the canal at the bony–cartilaginous junction.",
+    "Cranial nerve palsies mean the infection has spread through the skull base. The facial nerve (VII) is usually affected first, where it exits at the stylomastoid foramen, then IX–XII at the jugular foramen. This means advanced disease.",
+    "Investigations: CRP and ESR (useful for monitoring), a culture swab, and CT and MRI of the skull base. A biopsy of the granulation tissue excludes squamous cell carcinoma of the ear canal, which can look similar.",
+    "Treatment: admission under ENT with prolonged antipseudomonal antibiotics (e.g. IV ceftazidime or piperacillin–tazobactam, often stepped down to oral ciprofloxacin) for at least 6 weeks, tight glucose control, and aural toilet.",
+    "Death rates are significant if treatment is delayed, so treat any persistent ear pain in a person with diabetes with suspicion."
   ],
-  ref:"NICE CKS Otitis externa (red flags); ENT emergency pathways"
+  why:[
+    "This is a bone infection of the skull base, not a canal infection. More drops would only delay effective treatment.",
+    "Flucloxacillin does not cover Pseudomonas, and oral treatment in the community is not enough for skull base osteomyelitis.",
+    "The facial weakness is a complication of spreading infection, not Bell's palsy. Steroids alone would miss the diagnosis and could worsen the infection.",
+    "",
+    "Cranial nerve involvement makes this an emergency. A routine appointment risks further nerve palsies, venous sinus thrombosis or death."
+  ],
+  key:"Severe ear pain at night in an older person with diabetes, with granulation tissue in the canal, is necrotising otitis externa. A cranial nerve palsy (VII first) means skull base spread and needs same-day ENT.",
+  ref:"NICE CKS Otitis externa (red flags); ENT UK"
 },
 {
   topic:"Mastoiditis",
@@ -92,12 +132,22 @@ addBatch("ENT", [
   ],
   answer:1,
   explain:[
-    "Acute mastoiditis is a complication of AOM: infection spreads to the mastoid air cells, causing postauricular swelling and tenderness with the pinna pushed forwards.",
-    "NICE NG91 says to refer to hospital any child with AOM and suspected acute complications such as mastoiditis.",
-    "Treatment is IV antibiotics, with CT if there is suspicion of subperiosteal abscess or intracranial spread. Surgery (drainage or cortical mastoidectomy) may be needed.",
-    "Complications include meningitis, brain abscess, venous sinus thrombosis and facial nerve palsy."
+    "Diagnosis: acute mastoiditis is infection that has spread from the middle ear into the mastoid air cells. It is the commonest complication of AOM and is most common in young children.",
+    "Signs: fever, tenderness, redness and swelling behind the ear, with the pinna pushed forwards and outwards. The postauricular crease may be lost. The eardrum usually still shows AOM.",
+    "NICE NG91: refer to hospital any child with AOM and suspected acute complications, including mastoiditis, meningitis, intracranial abscess, venous sinus thrombosis or facial nerve palsy.",
+    "Hospital management: IV antibiotics (e.g. ceftriaxone or co-amoxiclav per local policy) and bloods. CT of the temporal bone and brain is needed if the child is not improving within 24–48 hours, or if a subperiosteal abscess or intracranial spread is suspected.",
+    "Surgery (incision and drainage of an abscess, grommet insertion, or cortical mastoidectomy) is needed if there is an abscess or IV antibiotics are not working.",
+    "Intracranial complications include meningitis, extradural, subdural or brain abscess, and sigmoid sinus thrombosis. Look for headache, drowsiness, neck stiffness or focal neurological signs."
   ],
-  ref:"NICE NG91 (referral for complications); ENT emergency practice"
+  why:[
+    "Mastoiditis is a deep infection with a risk of spread into the skull. Oral antibiotics at home are not safe, even with a review planned.",
+    "",
+    "Drops act only on the ear canal and cannot reach infected bone in the mastoid.",
+    "This is an emergency, not an outpatient problem. Waiting risks abscess formation and spread into the skull.",
+    "Pain relief alone ignores a serious bacterial complication that needs IV antibiotics."
+  ],
+  key:"A swelling behind the ear with the pinna pushed forwards after AOM is mastoiditis. Admit the same day for IV antibiotics and ENT review.",
+  ref:"NICE NG91 Otitis media (acute): referral for complications"
 },
 {
   topic:"Cholesteatoma",
@@ -112,12 +162,21 @@ addBatch("ENT", [
   ],
   answer:3,
   explain:[
-    "Cholesteatoma is a collection of squamous epithelium (keratin) in the middle ear that erodes nearby structures. It classically arises from an attic retraction pocket.",
-    "Features: painless, foul-smelling discharge and conductive hearing loss. It can progress to vertigo, facial palsy or intracranial infection by eroding the ossicles, the bony labyrinth or the tegmen.",
-    "Management is ENT referral for CT and surgical excision (mastoid surgery), with long-term follow-up because it can recur.",
-    "Otosclerosis and OME are not associated with keratin debris or chronic offensive discharge. Vestibular schwannoma causes sensorineural, not conductive, loss."
+    "Diagnosis: cholesteatoma is skin (keratinising squamous epithelium) growing in the middle ear and mastoid where it shouldn't be. It is not a tumour, but it slowly expands and erodes bone.",
+    "It usually forms from a retraction pocket in the pars flaccida (the attic, above the lateral process of the malleus), linked to Eustachian tube dysfunction. Congenital cholesteatoma appears as a white mass behind an intact eardrum in a child.",
+    "Typical features: painless, foul-smelling discharge that keeps coming back and does not settle with drops, plus conductive hearing loss in one ear from erosion of the ossicles.",
+    "As it erodes nearby structures it can cause vertigo (fistula into the lateral semicircular canal), facial nerve palsy, sensorineural loss, or intracranial infection such as meningitis or brain abscess through the tegmen.",
+    "Management: ENT referral for examination under the microscope, audiometry and CT of the temporal bone. Treatment is surgery (mastoidectomy), with long-term follow-up or a second-look operation because it often comes back."
   ],
-  ref:"ENT UK; NICE NG98 Hearing loss in adults (referral)"
+  why:[
+    "Chronic otitis externa causes itching and debris in the ear canal with a normal eardrum. It does not cause an attic retraction pocket or erode the ossicles.",
+    "Otosclerosis causes conductive loss with a normal eardrum and no discharge.",
+    "OME causes a dull, retracted drum with fluid. It does not produce keratin debris or offensive discharge, and is uncommon as a new problem in adults.",
+    "",
+    "Vestibular schwannoma causes sensorineural hearing loss with a normal eardrum, not discharge or conductive loss."
+  ],
+  key:"Long-standing foul-smelling ear discharge with conductive hearing loss and an attic retraction pocket containing keratin means cholesteatoma. It needs ENT referral and surgery.",
+  ref:"ENT UK; NICE NG98 Hearing loss in adults"
 },
 {
   topic:"Otosclerosis",
@@ -132,11 +191,20 @@ addBatch("ENT", [
   ],
   answer:0,
   explain:[
-    "Otosclerosis: abnormal bone remodelling fixes the stapes footplate, causing progressive conductive hearing loss. It usually starts at age 20–40 and is autosomal dominant with variable penetrance.",
-    "It is more common in women and can worsen in pregnancy. The tympanic membrane is usually normal. A 'flamingo-pink' blush (Schwartze sign) is occasionally seen.",
-    "Bilateral conductive loss gives negative Rinne on both sides with a central Weber. The audiogram may show a Carhart notch at 2 kHz.",
-    "Options include hearing aids or stapedectomy/stapedotomy. Presbycusis and noise-induced loss are sensorineural, and OME shows an abnormal tympanic membrane."
+    "Diagnosis: otosclerosis is abnormal bone remodelling around the oval window that fixes the stapes footplate, so sound is not passed into the cochlea. It causes progressive conductive hearing loss.",
+    "Typical features: onset at age 20–40, usually in both ears, a family history (autosomal dominant with variable penetrance), more common in women, and often worse in pregnancy (oestrogen effect).",
+    "The eardrum is normal. A pink blush behind it from active vascular bone (Schwartze sign) is occasionally seen. Some patients hear better in noisy places (paracusis of Willis).",
+    "Tuning forks: Rinne negative (bone better than air) means conductive loss in that ear. With equal loss in both ears, Weber is central. Audiometry shows an air–bone gap, often with a dip in bone conduction at 2 kHz (Carhart notch). Tympanometry is usually normal (type A, sometimes a shallow As).",
+    "Options include hearing aids, or surgery (stapedotomy or stapedectomy, where a prosthesis replaces the fixed stapes), which usually works well."
   ],
+  why:[
+    "",
+    "Presbycusis is sensorineural, mainly high-frequency, and starts in older adults. Rinne would be positive.",
+    "Ménière's causes episodes of vertigo with fluctuating low-frequency sensorineural loss, tinnitus and ear fullness.",
+    "Noise-induced loss is sensorineural, with a dip at 4 kHz, after noise exposure. Rinne would be positive.",
+    "OME would make the eardrums look dull and retracted with poor mobility (flat tympanogram). Here they look normal."
+  ],
+  key:"A young woman with conductive hearing loss in both ears, a normal eardrum, a family history and worsening in pregnancy has otosclerosis.",
   ref:"ENT UK; NICE NG98 Hearing loss in adults"
 },
 {
@@ -152,11 +220,20 @@ addBatch("ENT", [
   ],
   answer:2,
   explain:[
-    "Age-related hearing loss (presbycusis) is gradual, bilateral and symmetrical, sensorineural, and affects the high frequencies first, so speech in background noise is hardest to follow.",
-    "NICE NG98: refer adults with hearing difficulties for audiological assessment. Hearing aids help, and untreated hearing loss is linked to social isolation and dementia risk.",
-    "MRI of the internal auditory meati is for asymmetrical sensorineural loss (to look for a vestibular schwannoma), not symmetrical loss.",
-    "Steroids are for sudden sensorineural loss, not gradual age-related loss."
+    "Diagnosis: age-related hearing loss (presbycusis) is gradual loss of cochlear hair cells. It is symmetrical, sensorineural, and affects high frequencies first. Consonants such as s, f and th are lost first, so speech sounds mumbled, especially in background noise.",
+    "NICE NG98: refer adults with hearing difficulties that are not caused by wax or infection for an audiological assessment. This can be direct to audiology when there are no red flags.",
+    "Hearing aids improve communication and quality of life. Untreated hearing loss is linked to social isolation, depression and a higher risk of dementia. It is one of the largest modifiable dementia risk factors.",
+    "Other support includes communication strategies, assistive listening devices (TV streamers, loop systems) and, for severe to profound loss, assessment for a cochlear implant.",
+    "Red flags that change the pathway: sudden or rapidly worsening loss, loss in one ear or uneven between ears, or neurological signs."
   ],
+  why:[
+    "MRI of the internal auditory meati is for asymmetrical sensorineural loss or one-sided tinnitus, to exclude a vestibular schwannoma. Symmetrical age-related loss does not need imaging.",
+    "Gradual symmetrical loss without red flags is not urgent. Urgent referral is for loss that worsens rapidly over 4–90 days.",
+    "",
+    "Steroids are used for sudden sensorineural hearing loss, not gradual age-related loss.",
+    "Hearing aids help communication and may reduce dementia risk, so doing nothing is wrong."
+  ],
+  key:"Gradual, symmetrical, high-frequency sensorineural loss in an older adult is presbycusis. Refer to audiology for hearing aids, without imaging.",
   ref:"NICE NG98 Hearing loss in adults: assessment and management"
 },
 {
@@ -172,12 +249,21 @@ addBatch("ENT", [
   ],
   answer:4,
   explain:[
-    "Unilateral or asymmetrical sensorineural hearing loss with tinnitus raises suspicion of a vestibular schwannoma (acoustic neuroma), a benign Schwann cell tumour of the vestibulocochlear nerve in the cerebellopontine angle.",
-    "A reduced corneal reflex suggests CN V involvement as it grows. Larger tumours can affect CN VII and cause cerebellar signs or hydrocephalus. Bilateral tumours suggest neurofibromatosis type 2.",
-    "NICE NG98: consider MRI of the internal auditory meati for sensorineural hearing loss with an asymmetry of 15 dB or more at 2 adjacent frequencies. MRI (gadolinium-enhanced where needed) is the investigation of choice. CT may miss small tumours.",
-    "Management is observation with serial MRI, stereotactic radiosurgery, or microsurgery, depending on size, growth and symptoms."
+    "Diagnosis: a vestibular schwannoma (acoustic neuroma) is a benign, slow-growing tumour of Schwann cells on the vestibular part of the vestibulocochlear nerve (VIII), in the internal auditory meatus and cerebellopontine angle.",
+    "Typical features: hearing loss and tinnitus in one ear or worse in one ear, and imbalance rather than true vertigo, because slow growth lets the brain compensate.",
+    "As it grows: a reduced corneal reflex (V, often the earliest sign beyond VIII), facial numbness, facial weakness (VII, a late sign), cerebellar signs, and hydrocephalus from compression of the fourth ventricle. Tumours on both sides mean neurofibromatosis type 2 (NF2-related schwannomatosis).",
+    "NICE NG98: consider MRI of the internal auditory meati for sensorineural loss that differs between ears by 15 dB or more at 2 adjacent frequencies (using bone-conduction thresholds), or for tinnitus in one ear. Contrast-enhanced MRI is the gold standard.",
+    "Management depends on size, growth and symptoms: watching with serial MRI (many grow very slowly), stereotactic radiosurgery (Gamma Knife), or microsurgery. All carry risks to hearing and the facial nerve."
   ],
-  ref:"NICE NG98 Hearing loss in adults (1.1, MRI of the IAMs)"
+  why:[
+    "CT, especially without contrast, can miss small tumours in the internal auditory canal. MRI is the investigation of choice.",
+    "Tympanometry tests middle ear function and would be normal in sensorineural loss. It cannot show a tumour.",
+    "Dix–Hallpike diagnoses BPPV, which causes brief positional vertigo, not progressive hearing loss in one ear.",
+    "Caloric testing may show reduced vestibular function on that side, but it does not identify the cause. Imaging is still needed.",
+    ""
+  ],
+  key:"Sensorineural loss or tinnitus in one ear (a difference of 15 dB or more at 2 adjacent frequencies) needs MRI of the internal auditory meati to exclude vestibular schwannoma. A reduced corneal reflex suggests a larger tumour.",
+  ref:"NICE NG98 Hearing loss in adults (MRI of the IAMs)"
 },
 {
   topic:"Ménière's disease",
@@ -192,15 +278,25 @@ addBatch("ENT", [
   ],
   answer:1,
   explain:[
-    "Ménière's disease (endolymphatic hydrops): episodes of vertigo lasting 20 minutes to 24 hours, with fluctuating low-frequency sensorineural hearing loss, tinnitus and aural fullness.",
-    "For an acute attack, use a vestibular sedative or antiemetic. Prochlorperazine works well, and the buccal (or IM) route helps if she is vomiting. Use it for a few days only, as long-term use slows vestibular compensation.",
-    "Betahistine, lifestyle changes (less salt and caffeine) and sometimes diuretics are used to prevent attacks, not treat them. Intratympanic steroids or gentamicin are specialist options for frequent attacks.",
-    "She should tell the DVLA and stop driving until her symptoms are controlled. The Epley manoeuvre is for BPPV."
+    "Background: Ménière's disease is excess fluid in the inner ear (endolymphatic hydrops). Attacks of spinning vertigo last 20 minutes to 12 hours. They come with fluctuating low-frequency sensorineural hearing loss, tinnitus and ear fullness, usually in one ear.",
+    "Attacks often start with ear fullness or louder tinnitus. Over years, hearing in the affected ear tends to get permanently worse. Sudden drop attacks (Tumarkin crises) can happen.",
+    "NICE CKS, acute attack: give a vestibular sedative or antiemetic such as prochlorperazine or an antihistamine (cyclizine, cinnarizine). If she is vomiting, use the buccal route (prochlorperazine 3–6 mg) or IM. Admit if she cannot keep fluids down.",
+    "Use vestibular sedatives for a few days only, because long-term use slows the brain's natural compensation.",
+    "Prevention: betahistine, reducing salt, caffeine and alcohol, and managing stress. Specialist options for frequent attacks include intratympanic steroid or gentamicin, and surgery.",
+    "Driving: she must stop driving and tell the DVLA if she has sudden, disabling vertigo without warning. Advise on safety at heights and when swimming."
   ],
-  ref:"NICE CKS Ménière's disease; NHS ENT referral guidance"
+  why:[
+    "Betahistine is used to prevent attacks, not treat them. It also needs to be swallowed, and she is vomiting.",
+    "",
+    "The Epley manoeuvre treats BPPV (loose crystals in a semicircular canal). It does not help Ménière's.",
+    "Oral steroids are not a standard treatment for an acute Ménière's attack, and she cannot keep tablets down.",
+    "Intratympanic gentamicin is a specialist treatment for frequent attacks that have not responded to other treatment. It deliberately destroys vestibular function and can damage hearing, so it is never used for a single attack in primary care."
+  ],
+  key:"For an acute Ménière's attack, give a short course of vestibular sedative (buccal prochlorperazine if vomiting). Betahistine and lifestyle changes are for prevention.",
+  ref:"NICE CKS Ménière's disease"
 },
 {
-  topic:"BPPV",
+  topic:"Benign paroxysmal positional vertigo",
   stem:"A 63-year-old woman has a 2-week history of brief spinning episodes, each lasting under a minute, when she rolls over in bed or looks up to a high shelf. She has no hearing loss or tinnitus. On the Dix–Hallpike test with her head turned to the right, after a few seconds' delay she develops vertigo and upbeating, torsional nystagmus that fades within 30 seconds.",
   lead:"What is the most appropriate management?",
   options:[
@@ -212,11 +308,20 @@ addBatch("ENT", [
   ],
   answer:1,
   explain:[
-    "BPPV: brief vertigo (seconds) triggered by head position, with no hearing loss. It is usually caused by otoconia in the posterior semicircular canal.",
-    "A positive Dix–Hallpike shows latency, then torsional upbeating nystagmus towards the lower ear that fades and fatigues on repeat testing.",
-    "First-line treatment is the Epley manoeuvre, which works in most patients. Brandt–Daroff exercises are a home alternative. Recurrence is common.",
-    "Vestibular sedatives don't work for BPPV and slow compensation. Imaging is only needed for atypical features, e.g. nystagmus with no latency, no fatigue or purely vertical (central signs)."
+    "Diagnosis: benign paroxysmal positional vertigo (BPPV) is the commonest cause of vertigo. Loose otoconia (calcium carbonate crystals) move into a semicircular canal, usually the posterior canal, and wrongly trigger the sense of rotation when the head moves.",
+    "Typical history: brief vertigo lasting seconds to under a minute, triggered by lying down, rolling over in bed, or looking up or down. There is no hearing loss or tinnitus. Risk factors include older age, head injury and previous vestibular neuritis.",
+    "A positive Dix–Hallpike for posterior canal BPPV: vertigo and nystagmus after a delay of a few seconds, which is upbeating and torsional with the top of the eye beating towards the lower ear, lasts under a minute, and fatigues with repeated testing.",
+    "Treatment: the Epley manoeuvre moves the crystals back into the utricle and cures most patients in one or two sessions. Brandt–Daroff exercises can be done at home. Recurrence is common, around half within 5 years.",
+    "Atypical features need further assessment and imaging: no delay or no fatigue, purely downbeating or vertical nystagmus, other neurological signs, or failure of repeated manoeuvres."
   ],
+  why:[
+    "Betahistine is used for Ménière's and does not help BPPV.",
+    "",
+    "Vestibular sedatives do not treat the cause, and long-term use slows the brain's compensation. They are only for short-term nausea, if at all.",
+    "The history and Dix–Hallpike are typical, so imaging is not needed. MRI is for atypical or central features.",
+    "Brief vertigo triggered by position, with typical Dix–Hallpike findings and no neurological signs, is a peripheral problem, not a stroke."
+  ],
+  key:"Brief vertigo triggered by position, with upbeating torsional nystagmus after a delay on Dix–Hallpike, is BPPV. Treat with the Epley manoeuvre, not medication.",
   ref:"NICE CKS Benign paroxysmal positional vertigo"
 },
 {
@@ -232,12 +337,21 @@ addBatch("ENT", [
   ],
   answer:3,
   explain:[
-    "Vestibular neuronitis is inflammation of the vestibular nerve, often after a viral infection. It causes acute, continuous vertigo lasting days, with no hearing loss.",
-    "Labyrinthitis is the same picture plus hearing loss and/or tinnitus, because the cochlea is involved.",
-    "The HINTS exam helps rule out stroke in acute vestibular syndrome. A peripheral pattern is an abnormal head impulse, unidirectional horizontal nystagmus and no skew. A normal head impulse, direction-changing or vertical nystagmus, or skew suggests a central cause.",
-    "Treatment is a short course of a vestibular sedative (e.g. prochlorperazine for up to 3 days), then early mobilisation and vestibular rehabilitation."
+    "Diagnosis: vestibular neuronitis (vestibular neuritis) is inflammation of the vestibular nerve, probably viral, and often follows an upper respiratory infection. It causes sudden, constant vertigo lasting days, with nausea and vomiting, but hearing is normal.",
+    "It is an 'acute vestibular syndrome': continuous vertigo, nystagmus, nausea and unsteadiness. The key question in any acute vestibular syndrome is whether it is peripheral or a stroke.",
+    "The HINTS examination (Head Impulse, Nystagmus, Test of Skew) separates them. A peripheral pattern is an abnormal head impulse test (a corrective catch-up saccade towards the affected side, here the left), horizontal nystagmus in one direction only, and no skew deviation.",
+    "Features suggesting a central cause: a normal head impulse test in a patient with acute constant vertigo, nystagmus that changes direction or is vertical, skew deviation, inability to walk, or other neurological signs. HINTS is only reliable when done by a trained examiner.",
+    "Treatment: a short course of vestibular sedative (e.g. prochlorperazine or an antihistamine for no more than 3 days), early mobilisation, and vestibular rehabilitation (Cawthorne–Cooksey exercises). Most recover over weeks as the brain compensates."
   ],
-  ref:"NICE CKS Vertigo / vestibular neuronitis"
+  why:[
+    "Labyrinthitis is the same picture plus hearing loss or tinnitus, because the cochlea is also involved. His hearing is normal.",
+    "BPPV causes brief vertigo lasting seconds and triggered by position, not constant vertigo for days.",
+    "His HINTS findings are peripheral (abnormal head impulse, nystagmus in one direction, no skew) and gait is normal, so stroke is much less likely.",
+    "",
+    "Ménière's causes recurrent attacks lasting minutes to hours, with fluctuating hearing loss, tinnitus and ear fullness."
+  ],
+  key:"Constant vertigo for days after a viral illness, with normal hearing and a peripheral HINTS pattern, is vestibular neuronitis. If there is also hearing loss, it is labyrinthitis.",
+  ref:"NICE CKS Vertigo"
 },
 {
   topic:"Ramsay Hunt syndrome",
@@ -252,19 +366,29 @@ addBatch("ENT", [
   ],
   answer:4,
   explain:[
-    "Ramsay Hunt syndrome (herpes zoster oticus) is reactivation of varicella-zoster virus in the geniculate ganglion. It causes ear pain, vesicles in the ear canal or on the pinna, and a lower motor neuron facial palsy, sometimes with vertigo or hearing loss (CN VIII).",
-    "Treatment is an antiviral plus a corticosteroid, started as early as possible (ideally within 72 hours), with eye protection if the eye won't close.",
-    "Its prognosis is worse than Bell's palsy, so steroids alone (as in Bell's) are not enough.",
-    "Antibiotic drops treat otitis externa, which has no vesicles or facial palsy."
+    "Diagnosis: Ramsay Hunt syndrome (herpes zoster oticus) is reactivation of varicella-zoster virus in the geniculate ganglion of the facial nerve.",
+    "Classic triad: ear pain, vesicles in the ear canal or on the pinna (sometimes on the palate or tongue), and a lower motor neuron facial palsy affecting the forehead. Because the vestibulocochlear nerve is nearby, vertigo, tinnitus or hearing loss are common.",
+    "Pain and facial weakness can come before the vesicles, so look carefully in the ear of anyone with facial palsy.",
+    "Treatment: an oral antiviral (aciclovir or valaciclovir) plus oral prednisolone, started as early as possible (ideally within 72 hours), with ENT review.",
+    "Eye care is essential if the eye won't close: lubricating drops by day, ointment and taping at night. Refer urgently to ophthalmology if the eye becomes red or painful.",
+    "Prognosis is worse than for Bell's palsy, with only about half recovering fully, so the case for early combined treatment is strong."
   ],
-  ref:"NICE CKS Herpes zoster / Bell's palsy; ENT UK"
+  why:[
+    "Steroids alone are the treatment for Bell's palsy. In Ramsay Hunt syndrome there is active viral infection, so an antiviral is needed too.",
+    "Antibiotic drops treat bacterial otitis externa, which does not cause vesicles or facial palsy.",
+    "There is no bacterial infection to treat, and IV antibiotics would not act on varicella-zoster virus.",
+    "Recovery is often incomplete without treatment, and early antiviral plus steroid gives the best chance of facial recovery.",
+    ""
+  ],
+  key:"Ear pain, vesicles in the ear and a lower motor neuron facial palsy means Ramsay Hunt syndrome. Treat with an antiviral plus prednisolone, and protect the eye.",
+  ref:"NICE CKS Herpes zoster; ENT UK"
 },
 {
   topic:"Bell's palsy",
   stem:"A 34-year-old woman woke this morning with drooping on the left side of her face. She cannot wrinkle her left forehead or fully close her left eye. There is no rash or vesicles, the ears are normal, and the rest of the neurological examination is normal. Symptoms began less than 24 hours ago.",
   lead:"What is the most appropriate management?",
   options:[
-    "Oral prednisolone (e.g. 25 mg twice daily for 10 days) plus eye protection with lubricating drops and taping the eye at night",
+    "Oral prednisolone (e.g. 50 mg daily for 10 days) plus eye protection with lubricating drops and taping the eye at night",
     "Oral aciclovir alone",
     "Urgent CT head via the stroke pathway",
     "Reassurance only, with no medication",
@@ -272,15 +396,24 @@ addBatch("ENT", [
   ],
   answer:0,
   explain:[
-    "Forehead involvement means a lower motor neuron (facial nerve) lesion. Bell's palsy is the idiopathic form. A stroke (upper motor neuron lesion) spares the forehead because of bilateral cortical supply.",
-    "NICE CKS: if presenting within 72 hours, prescribe prednisolone (e.g. 25 mg twice daily for 10 days, or 60 mg daily for 5 days then taper).",
-    "Protect the eye: lubricating drops by day, ointment at night and taping the eye shut, because she can't close it. Refer urgently to ophthalmology if eye pain or redness develops.",
-    "Antivirals alone don't help. Refer if there is no improvement in 3 weeks, or if atypical features appear (e.g. other cranial nerves involved, or a gradual onset)."
+    "Diagnosis: weakness of the whole of one side of the face, including the forehead, is a lower motor neuron (facial nerve) lesion. Bell's palsy is the idiopathic form, coming on over up to 72 hours. A diagnosis of exclusion means checking the ears, parotid, skin and other cranial nerves.",
+    "Why the forehead matters: the upper face gets input from both sides of the brain, so a stroke (upper motor neuron lesion) spares forehead movement. If the forehead is weak, the problem is in the nerve.",
+    "NICE CKS: if seen within 72 hours, give prednisolone, either 50 mg daily for 10 days, or 60 mg daily for 5 days then reduced by 10 mg a day. Steroids improve the chance of full recovery.",
+    "Eye protection: she cannot close the eye, so the cornea is at risk. Use lubricating drops by day and ointment with taping or a patch at night. Refer urgently to ophthalmology if the eye becomes painful or red.",
+    "Prognosis: most recover fully, usually within 3–4 months. Refer to ENT or plastics if there is no improvement after 3 weeks, or for ongoing weakness at 3 months. Refer sooner for atypical features: other cranial nerves involved, gradual onset, a parotid mass, or recurrent palsy."
   ],
+  why:[
+    "",
+    "Antivirals on their own do not improve recovery in Bell's palsy. They are only considered alongside steroids in severe cases, or when Ramsay Hunt syndrome is suspected.",
+    "Forehead weakness means a lower motor neuron lesion. A stroke would spare the forehead, and the rest of the examination is normal.",
+    "Steroids within 72 hours improve the chance of full recovery, and the eye needs protecting. Doing nothing risks corneal damage.",
+    "Surgical decompression is not part of routine UK management of Bell's palsy."
+  ],
+  key:"Facial weakness including the forehead is a lower motor neuron (Bell's) palsy. Give prednisolone within 72 hours and protect the eye. If the forehead is spared, think stroke.",
   ref:"NICE CKS Bell's palsy"
 },
 {
-  topic:"Ear wax",
+  topic:"Earwax",
   stem:"A 70-year-old man has had a blocked feeling and reduced hearing in his right ear for 2 weeks. He has no pain, discharge or previous ear surgery. Otoscopy shows hard wax completely blocking the right ear canal, so the tympanic membrane can't be seen.",
   lead:"What is the most appropriate first-line management?",
   options:[
@@ -292,11 +425,21 @@ addBatch("ENT", [
   ],
   answer:2,
   explain:[
-    "Impacted wax is common in older people and hearing aid users.",
-    "First-line treatment is softening drops (olive oil or sodium bicarbonate) for 3–5 days. Some cases then clear on their own.",
-    "NICE NG98: if the wax persists, offer ear irrigation or microsuction in primary or community care.",
-    "Don't irrigate if the tympanic membrane is perforated, grommets are in place, there's a history of ear surgery, or there's acute otitis externa. Advise against cotton buds."
+    "Background: earwax is normal and self-cleaning. Impaction is more common in older people, hearing aid users, people with narrow or hairy canals, and people who use cotton buds.",
+    "Symptoms of impaction: conductive hearing loss, a feeling of fullness, tinnitus, itching, and sometimes dizziness or cough (from vagal stimulation).",
+    "First line: softening drops such as olive oil, almond oil or sodium bicarbonate, used for 3–5 days. Some cases clear without anything else.",
+    "NICE NG98: if wax is still causing problems, offer irrigation (electronic, not a metal syringe) or microsuction in primary or community care.",
+    "Don't irrigate if there is or may be a perforation, grommets in place, previous ear surgery (except grommets that have come out more than 18 months ago), a cleft palate, or acute otitis externa. Use microsuction instead.",
+    "Recheck hearing after removal. If hearing loss persists, refer for audiology assessment."
   ],
+  why:[
+    "Cotton buds push wax deeper, make impaction worse and can injure the canal or eardrum.",
+    "There is no infection, so antibiotics have no role.",
+    "",
+    "Uncomplicated wax is managed in primary or community care. ENT is only needed if removal fails or there are contraindications.",
+    "Wicks are for an ear canal so swollen by otitis externa that drops can't get in. They are not used for wax."
+  ],
+  key:"For impacted wax, use softening drops for 3–5 days, then irrigation or microsuction. Don't irrigate if the eardrum may be perforated or the ear has had surgery.",
   ref:"NICE NG98 Hearing loss in adults (earwax); NICE CKS Earwax"
 },
 {
@@ -312,12 +455,22 @@ addBatch("ENT", [
   ],
   answer:0,
   explain:[
-    "A perforation after acute otitis media relieves the pressure and pain. Most small central perforations heal on their own within about 6 weeks.",
-    "Advise keeping water out of the ear (no swimming, and protect it when showering) until healed, then review. Refer to ENT if it has not healed by 6 weeks, or if there is persistent discharge or hearing loss.",
-    "If antibiotics are needed for otorrhoea, avoid potentially ototoxic aminoglycoside drops with a perforation unless a specialist advises them.",
-    "Myringoplasty is for persistent perforations, not acute ones."
+    "Background: pressure from pus in AOM can burst the eardrum. Pain settles suddenly as the pressure is released and discharge appears. Other causes include trauma (cotton buds, a slap, blast injury) and barotrauma.",
+    "Most small central perforations heal on their own within about 6 weeks. The eardrum's outer layer migrates across the hole.",
+    "Advice: keep the ear dry (no swimming, and use cotton wool with Vaseline when showering), avoid putting anything in the ear, and treat pain.",
+    "If there is active discharge from AOM, oral amoxicillin is reasonable. If topical treatment is needed, use a quinolone (e.g. ciprofloxacin), not an aminoglycoside, because of the risk of ototoxicity.",
+    "Review at about 6 weeks. Refer to ENT if it has not healed, there is ongoing discharge or hearing loss, or there is vertigo, which suggests inner ear involvement.",
+    "A chronic perforation that does not heal can be repaired electively with a graft (myringoplasty), typically using temporalis fascia."
   ],
-  ref:"NICE CKS Otitis media – acute; ENT UK"
+  why:[
+    "",
+    "Acute small perforations usually heal on their own, so urgent surgery is not needed.",
+    "Aminoglycoside drops such as gentamicin can damage the inner ear if they get through a perforation, and there is no active infection to treat.",
+    "Myringoplasty is only for perforations that have not healed after months, not acute ones that will probably heal.",
+    "Water can carry bacteria into the middle ear and cause infection. Keep the ear dry until the perforation has healed."
+  ],
+  key:"Most acute small perforations heal on their own in about 6 weeks. Keep the ear dry, avoid aminoglycoside drops, and refer if it has not healed.",
+  ref:"NICE CKS Otitis media (acute); ENT UK"
 },
 {
   topic:"Nasal foreign body",
@@ -332,15 +485,24 @@ addBatch("ENT", [
   ],
   answer:4,
   explain:[
-    "Unilateral, foul-smelling, sometimes blood-stained nasal discharge in a young child is a foreign body until proven otherwise.",
-    "Removal options: the 'parent's kiss' (blow into the mouth while blocking the clear nostril), or removal under direct vision by ENT or ED staff with suitable instruments.",
-    "A button battery in the nose is an emergency because it causes caustic injury, so it needs immediate removal. Magnets are also high risk.",
-    "Allergic rhinitis and sinusitis are usually bilateral. Unilateral choanal atresia tends to cause lifelong unilateral discharge, not a 10-day history. Nasal polyps are rare in young children and, if found, suggest cystic fibrosis."
+    "In a young child, a foul-smelling, sometimes blood-stained discharge from one nostril is a foreign body until proven otherwise. Children often don't say they have put something in their nose.",
+    "Common objects: beads, foam, paper, food and toy parts. The bad smell comes from bacteria growing around the object.",
+    "Removal: if the child cooperates, try the 'parent's kiss' first. The parent blocks the clear nostril and blows a short puff into the child's mouth. If that fails, a doctor removes it under direct vision with a headlight and suitable instruments (hook, forceps or suction). If that fails or the child won't cooperate, ENT removes it under anaesthetic.",
+    "Emergencies: button batteries cause caustic burns within hours and can perforate the septum, so remove them immediately. Paired magnets on either side of the septum can cause pressure necrosis.",
+    "After removal, check both nostrils and both ears, because children often insert more than one object."
   ],
+  why:[
+    "Sinusitis usually affects both sides after a cold, with fever or facial pain. Discharge from one side only in a toddler points to a foreign body.",
+    "Choanal atresia affecting both sides causes breathing difficulty at birth. Atresia on one side causes long-standing discharge from that side, not a new 10-day history.",
+    "Allergic rhinitis is bilateral, with clear watery discharge and sneezing, not foul-smelling, blood-stained discharge.",
+    "Nasal polyps are rare in young children (consider cystic fibrosis) and don't cause foul-smelling discharge.",
+    ""
+  ],
+  key:"Foul-smelling discharge from one nostril in a toddler is a nasal foreign body until proven otherwise. A button battery needs emergency removal.",
   ref:"ENT UK; RCEM paediatric foreign body guidance"
 },
 {
-  topic:"Epistaxis",
+  topic:"Epistaxis: first aid",
   stem:"A 68-year-old man presents with a nosebleed from his right nostril that started 5 minutes ago. He takes no anticoagulant or antiplatelet medication. He is alert, with pulse 88/min and BP 148/86 mmHg.",
   lead:"What is the most appropriate immediate first-aid advice?",
   options:[
@@ -352,15 +514,24 @@ addBatch("ENT", [
   ],
   answer:1,
   explain:[
-    "Most nosebleeds are anterior, from Little's area (Kiesselbach's plexus), and stop with correct first aid.",
-    "Sit up, lean forward, spit out blood rather than swallowing it, and firmly pinch the soft cartilaginous part of the nose (not the bony bridge) without releasing for at least 10–15 minutes. An ice pack can help.",
-    "If bleeding continues: topical vasoconstrictor or anaesthetic, then cautery (silver nitrate) if the bleeding point is visible, then nasal packing, with ENT referral for posterior or persistent bleeds.",
-    "Lying back or tilting the head back makes blood run into the throat, causing vomiting and airway risk."
+    "Background: about 90% of nosebleeds are anterior, from Little's area (Kiesselbach's plexus) on the front of the septum, where several arteries join. Posterior bleeds, from sphenopalatine artery branches, are less common, heavier, and more likely in older people.",
+    "First aid: sit up and lean forward, open the mouth, and spit blood out rather than swallowing it. Firmly pinch the soft cartilaginous part of the nose, not the bony bridge, without letting go for 10–15 minutes. Sucking ice or an ice pack on the bridge can help.",
+    "If bleeding continues: clear clots and apply a cotton wool pledget soaked in a topical vasoconstrictor and local anaesthetic. If a bleeding point is seen, cauterise it with silver nitrate (one side of the septum only, to avoid perforation).",
+    "If cautery fails or no source is seen: use anterior nasal packing (e.g. a nasal tampon) and refer to ENT. Persistent or posterior bleeds may need posterior packing, endoscopic cautery or sphenopalatine artery ligation.",
+    "Assess for shock (pulse, BP), check FBC and clotting where relevant, review anticoagulants, and look for causes such as hypertension, trauma, coagulopathy and, rarely, tumours."
   ],
-  ref:"NICE CKS Epistaxis; ENT UK first-aid guidance"
+  why:[
+    "Lying flat with the head back lets blood run into the throat, where it may be swallowed or inhaled. Swallowed blood causes vomiting, and the bleed is hard to judge.",
+    "",
+    "Pressing the bony bridge does not compress Little's area, which is in the soft, cartilaginous front part of the nose. Five minutes is too short.",
+    "Tilting the head back and swallowing blood risks vomiting and aspiration, and hides how much is being lost.",
+    "Packing is used if first aid, a vasoconstrictor and cautery fail. Most anterior bleeds stop with correct first aid."
+  ],
+  key:"For a nosebleed: sit forward, pinch the soft part of the nose firmly for 10–15 minutes, and spit blood out. Then use cautery if a bleeding point is seen, and packing if bleeding continues.",
+  ref:"NICE CKS Epistaxis"
 },
 {
-  topic:"Epistaxis",
+  topic:"Epistaxis: recurrent in children",
   stem:"A 10-year-old boy has had recurrent short nosebleeds for 3 months, each stopping with first aid. Anterior rhinoscopy shows crusting and prominent vessels over Little's area on the left. FBC is normal and there is no family history of bleeding disorders. He has a peanut allergy.",
   lead:"What is the most appropriate treatment?",
   options:[
@@ -372,11 +543,20 @@ addBatch("ENT", [
   ],
   answer:3,
   explain:[
-    "Recurrent anterior epistaxis in children is usually caused by vestibulitis or crusting over Little's area.",
-    "Naseptin (chlorhexidine and neomycin) applied for about 10 days is first line, but it contains arachis (peanut) oil, so it is contraindicated in peanut (and soya) allergy.",
-    "Mupirocin nasal ointment is the alternative for people allergic to peanut or neomycin.",
-    "Cautery may be used if a bleeding vessel is seen and topical treatment fails. Investigate further (e.g. coagulation) only if there are red flags, such as a family history or bruising."
+    "Background: recurrent anterior nosebleeds are very common in children. They are usually caused by crusting and low-grade bacterial colonisation (often Staphylococcus aureus) of the nasal vestibule over Little's area, made worse by nose picking.",
+    "First-line treatment: an antiseptic cream applied inside the nose for about 10 days. Naseptin (chlorhexidine with neomycin) is used twice daily for 10 days. It reduces crusting and colonisation, so the vessels bleed less.",
+    "Naseptin contains arachis (peanut) oil, so it must not be used in people with peanut or soya allergy. Mupirocin nasal ointment is the usual alternative.",
+    "Cautery is an option if a prominent vessel is seen and topical treatment fails. In children it can often be done under local anaesthetic if they cooperate.",
+    "Investigate further if there are red flags: bleeding from one side with obstruction (especially in adolescent boys, consider juvenile nasopharyngeal angiofibroma), easy bruising, a family history of bleeding disorders, or abnormal bloods."
   ],
+  why:[
+    "Naseptin would normally be first line, but it contains arachis (peanut) oil, so it is contraindicated in his peanut allergy.",
+    "Topical treatment comes first. Cautery under general anaesthetic is unnecessary for minor recurrent bleeds.",
+    "Long-term tranexamic acid is not used for minor recurrent nosebleeds in children.",
+    "",
+    "Short bleeds from Little's area with crusting, normal bloods and no obstruction are not a sign of cancer."
+  ],
+  key:"For recurrent childhood nosebleeds from Little's area, use an antiseptic nasal cream. Naseptin contains peanut oil, so use mupirocin if the child has a peanut allergy.",
   ref:"NICE CKS Epistaxis; BNF (Naseptin contraindications)"
 },
 {
@@ -392,12 +572,21 @@ addBatch("ENT", [
   ],
   answer:2,
   explain:[
-    "A septal haematoma is a collection of blood between the septal cartilage and its perichondrium, which supplies the cartilage with blood.",
-    "It needs same-day ENT drainage. If not drained it can lead to avascular necrosis of the septal cartilage (saddle-nose deformity) or a septal abscess, with risk of spreading infection.",
-    "Always look for a septal haematoma at the first assessment of any nasal injury. It feels soft and fluctuant, unlike a deviated septum, which is firm.",
-    "Nasal X-rays don't change management of nasal injuries."
+    "Diagnosis: a septal haematoma is blood collecting between the septal cartilage and its perichondrium after injury. The cartilage has no blood supply of its own and relies on the perichondrium, so the haematoma cuts off its supply.",
+    "Signs: nasal obstruction (often both sides), pain, and a smooth, soft, red or purple swelling of the septum that can be pushed in with a cotton bud. A deviated septum, by contrast, is firm.",
+    "It needs same-day ENT incision and drainage, then packing or quilting sutures to stop it refilling, and antibiotics.",
+    "If it is not drained, the cartilage can die within days, causing septal perforation and saddle-nose deformity. It can also become infected (septal abscess), with a risk of spread into the skull, such as cavernous sinus thrombosis.",
+    "Look for a septal haematoma when first assessing any nasal injury, including in children, because it is easy to miss under swelling."
   ],
-  ref:"ENT UK nasal trauma guidance; NHS ENT referral pathways"
+  why:[
+    "The 5–7 day review is for a simple nasal fracture. Waiting with a septal haematoma risks cartilage death and abscess.",
+    "Nasal bone X-rays don't change management and won't show a septal haematoma, which is diagnosed by looking inside the nose.",
+    "",
+    "Decongestants do nothing to a collection of blood, and a week's delay risks permanent deformity.",
+    "Antibiotics are given after drainage, but they cannot treat a haematoma on their own."
+  ],
+  key:"A soft, boggy swelling of the septum after nasal trauma is a septal haematoma. Drain it the same day to prevent saddle-nose deformity and abscess.",
+  ref:"ENT UK nasal trauma guidance"
 },
 {
   topic:"Nasal fracture",
@@ -412,15 +601,24 @@ addBatch("ENT", [
   ],
   answer:4,
   explain:[
-    "Isolated nasal fractures are a clinical diagnosis, and X-rays don't change management.",
-    "Swelling hides the deformity at first, so review in about 5–7 days once it settles.",
-    "If there is cosmetic deformity or blockage that bothers the patient, closed manipulation is best done within about 2 weeks, before the bones set. After about 3 weeks, a later septorhinoplasty is needed instead.",
-    "On the day of injury, exclude a septal haematoma, CSF leak and other facial or head injuries."
+    "Diagnosis: a nasal fracture is diagnosed clinically from deformity, tenderness, swelling and nosebleed. X-rays don't change management.",
+    "On the day of injury, exclude anything urgent: septal haematoma (needs same-day drainage), clear watery discharge suggesting CSF leak (skull base fracture), other facial fractures (double vision, numb cheek, problems with the bite), and head or neck injury.",
+    "Swelling hides the true shape of the nose at first. Review in clinic at about 5–7 days, once swelling has gone down, to judge any deformity or blockage.",
+    "If the patient is unhappy with the shape or has a blocked nose, closed manipulation under local or general anaesthetic is best done within about 2 weeks of injury, before the bones set.",
+    "After about 3 weeks the bones have set, and correction needs a later septorhinoplasty."
   ],
+  why:[
+    "Nasal X-rays don't change management and are not recommended for an isolated nasal injury.",
+    "Swelling at 2 hours makes it impossible to judge the shape properly. Manipulation is usually done after the swelling settles.",
+    "Open surgery is not the first approach for an acute simple nasal fracture.",
+    "He has visible deformity, so he needs review once the swelling settles. Without follow-up, the chance for simple manipulation may be missed.",
+    ""
+  ],
+  key:"Nasal fracture: exclude a septal haematoma and CSF leak on the day. Review at 5–7 days, and manipulate within 2 weeks if needed. No X-ray.",
   ref:"ENT UK nasal trauma guidance"
 },
 {
-  topic:"Acute sinusitis",
+  topic:"Acute sinusitis: under 10 days",
   stem:"A 34-year-old woman has had a blocked nose, thick nasal discharge and pain over her cheeks for 5 days, after a cold. She is afebrile and otherwise well, with no eye or neurological symptoms.",
   lead:"What is the most appropriate management?",
   options:[
@@ -432,15 +630,24 @@ addBatch("ENT", [
   ],
   answer:1,
   explain:[
-    "NICE NG79: for symptoms of 10 days or less, do not offer an antibiotic. Acute sinusitis is usually viral and self-limiting, lasting about 2–3 weeks.",
-    "Advise paracetamol or ibuprofen. Some people find nasal saline or a short course of decongestant helpful, though the evidence is limited (decongestants for 5 days at most because of rebound congestion).",
-    "If symptoms last more than 10 days without improvement, consider a high-dose nasal steroid and no antibiotic or a back-up prescription.",
-    "Refer urgently if there are periorbital, intracranial or systemic red flags."
+    "Diagnosis: acute sinusitis is inflammation of the paranasal sinuses with nasal blockage or discharge, facial pain or pressure, and reduced sense of smell. It usually follows a cold and is usually viral.",
+    "NICE NG79: if symptoms have lasted 10 days or less, do not offer an antibiotic. Most cases settle within 2–3 weeks whether or not an antibiotic is given.",
+    "Self-care: paracetamol or ibuprofen for pain and fever. Some people find nasal saline or a decongestant helps, but the evidence is limited, and decongestants should be used for 5–7 days at most because of rebound congestion.",
+    "Safety-net: come back if symptoms have not improved after about 10 days, if they get worse, or if red flags appear.",
+    "Red flags needing urgent hospital referral: swelling or redness around the eye, double vision or reduced vision, severe frontal headache, swelling over the forehead, neurological signs, meningism, or being systemically very unwell. These suggest orbital or intracranial complications."
   ],
+  why:[
+    "Phenoxymethylpenicillin is the first-choice antibiotic when one is needed, but at 5 days an antibiotic isn't indicated.",
+    "",
+    "Antibiotics are not given for symptoms of 10 days or less, and amoxicillin is not the first-choice drug for sinusitis in NICE NG79.",
+    "Imaging is only needed if a complication is suspected. Uncomplicated sinusitis is diagnosed clinically.",
+    "Uncomplicated acute sinusitis is managed with self-care. Referral is for red flags, or for chronic or recurrent sinusitis."
+  ],
+  key:"Acute sinusitis for 10 days or less: no antibiotic, just self-care and safety-netting. Swelling around the eye or neurological signs mean urgent hospital referral.",
   ref:"NICE NG79 Sinusitis (acute): antimicrobial prescribing"
 },
 {
-  topic:"Acute sinusitis",
+  topic:"Acute sinusitis: over 10 days",
   stem:"A 40-year-old man has had nasal congestion, purulent discharge and frontal headache for 14 days, with no improvement. He is afebrile and systemically well. There is no periorbital swelling, visual disturbance or neurological sign. He is not on other steroids.",
   lead:"What is the most appropriate management?",
   options:[
@@ -452,11 +659,20 @@ addBatch("ENT", [
   ],
   answer:2,
   explain:[
-    "NICE NG79: for symptoms lasting about 10 days or more without improvement, consider a high-dose nasal corticosteroid for 14 days in adults and children aged 12 or over (off-label, e.g. mometasone 200 micrograms twice daily).",
-    "Consider no antibiotic or a back-up prescription. A bacterial cause is more likely with several of: purulent discharge, severe localised unilateral pain, fever, or worsening after initial improvement ('double sickening').",
-    "If an antibiotic is needed, first line is phenoxymethylpenicillin. Co-amoxiclav is for systemically very unwell or high-risk patients, or when first line fails.",
-    "Imaging is only needed if complications are suspected."
+    "NICE NG79: if symptoms have lasted about 10 days or more without improvement, consider a high-dose nasal corticosteroid for 14 days in adults and children aged 12 and over (off-label, e.g. mometasone 200 micrograms in each nostril twice daily). It may modestly improve symptoms.",
+    "Antibiotics: consider no antibiotic or a back-up prescription. Bacterial infection is more likely with several of: purulent discharge, severe localised pain on one side, fever, raised CRP, or worsening after an initial improvement ('double sickening').",
+    "If an antibiotic is needed, first choice is phenoxymethylpenicillin for 5 days. Use doxycycline or clarithromycin for penicillin allergy. Co-amoxiclav is for people who are systemically very unwell, at high risk of complications, or not responding to first-line treatment.",
+    "Imaging is not routine. It is used if complications are suspected, or by ENT when planning surgery for chronic or recurrent disease.",
+    "Refer urgently with red flags such as orbital symptoms, neurological signs or severe systemic illness."
   ],
+  why:[
+    "Co-amoxiclav is not first choice. It is for people who are very unwell, at high risk, or have not responded to first-line treatment, and he is well.",
+    "CT is not needed without signs of complications. It would expose him to radiation without changing management.",
+    "",
+    "Oral steroids are not recommended for acute sinusitis. NICE suggests a nasal corticosteroid instead.",
+    "He has no red flags, so this can be managed in primary care."
+  ],
+  key:"Sinusitis for 10 days or more without improvement: consider a high-dose nasal steroid for 14 days, with no antibiotic or a back-up prescription. Phenoxymethylpenicillin is the first-choice antibiotic.",
   ref:"NICE NG79 Sinusitis (acute): antimicrobial prescribing"
 },
 {
@@ -472,15 +688,24 @@ addBatch("ENT", [
   ],
   answer:0,
   explain:[
-    "Unilateral nasal symptoms (blockage, blood-stained discharge, loss of smell) or a unilateral mass in an adult are red flags for sinonasal malignancy.",
-    "Working with hardwood dust (carpentry, joinery) is a recognised risk factor for sinonasal adenocarcinoma.",
-    "Ordinary nasal polyps from chronic rhinosinusitis are usually bilateral, pale and grey. A unilateral polyp or mass needs urgent ENT assessment with endoscopy, imaging and biopsy.",
-    "Don't delay referral with trials of topical treatment."
+    "Red flags: in an adult, nasal symptoms on one side only (blockage, blood-stained discharge, loss of smell) or a mass on one side suggest sinonasal cancer until proven otherwise.",
+    "Risk factors: hardwood dust (carpenters, joiners, furniture makers), which causes sinonasal adenocarcinoma; nickel and leather work; and smoking. The commonest types are squamous cell carcinoma and adenocarcinoma.",
+    "These cancers often present late. Look for spread into the orbit (double vision, proptosis, watering eye), cheek (numbness, swelling), mouth (loose teeth, palatal swelling) or skull base (headache).",
+    "Inflammatory nasal polyps from chronic rhinosinusitis are usually on both sides, pale, grey and mobile. A polyp or mass on one side needs urgent nasendoscopy, imaging (CT and MRI) and biopsy.",
+    "Do not delay referral with trials of nasal steroids or other medicines."
   ],
-  ref:"ENT UK; local suspected head and neck cancer pathways (NICE NG12 principles)"
+  why:[
+    "",
+    "Steroid drops suit bilateral inflammatory polyps. A mass on one side needs urgent assessment first, and a 3-month trial would delay diagnosis.",
+    "Antihistamines treat allergic rhinitis, which affects both sides, and would delay diagnosis of a possible cancer.",
+    "Routine referral is too slow for red flag features suggesting cancer.",
+    "Decongestants do not treat a mass and would only delay diagnosis."
+  ],
+  key:"Nasal blockage or blood-stained discharge on one side only in an adult, especially with wood dust exposure, needs an urgent suspected cancer referral to ENT.",
+  ref:"ENT UK; NICE NG12 (head and neck cancer principles)"
 },
 {
-  topic:"Tonsillitis and tonsillectomy",
+  topic:"Tonsillectomy criteria",
   stem:"A GP is reviewing several patients with recurrent sore throats to decide who meets the usual UK criteria for referral for tonsillectomy. In each case the sore throats are due to acute tonsillitis and are disabling, preventing normal functioning.",
   lead:"Which patient meets the criteria?",
   options:[
@@ -492,11 +717,20 @@ addBatch("ENT", [
   ],
   answer:3,
   explain:[
-    "SIGN 117 criteria, used across the UK: tonsillitis that is disabling, with 7 or more episodes in the preceding year, or 5 or more in each of the preceding 2 years, or 3 or more in each of the preceding 3 years.",
-    "If the criteria aren't met, advise about 6 months of watchful waiting with a symptom diary.",
-    "Other indications include recurrent quinsy and obstructive sleep-disordered breathing in children (assessed by ENT).",
-    "Complications include primary haemorrhage (within 24 hours) and secondary haemorrhage (usually days 5–10, often due to infection), which needs urgent admission."
+    "SIGN 117 criteria, used across the UK: sore throats due to acute tonsillitis that are disabling and stop normal functioning, with 7 or more well-documented episodes in the past year, or 5 or more in each of the past 2 years, or 3 or more in each of the past 3 years.",
+    "A useful way to remember it is 7–5–3: seven in 1 year, five a year for 2 years, three a year for 3 years.",
+    "If the criteria are not met, advise watchful waiting for about 6 months with a symptom diary, because episodes often become less frequent over time.",
+    "Other indications: recurrent quinsy (often after 2 episodes), suspected cancer (a tonsil enlarged on one side), and sleep-disordered breathing or obstructive sleep apnoea in children from large tonsils and adenoids.",
+    "Complications include primary haemorrhage (within 24 hours, usually surgical), secondary haemorrhage (days 5–10, usually infection, needing admission), pain often referred to the ear, and anaesthetic risks."
   ],
+  why:[
+    "4 episodes in 1 year is below the threshold of 7 in 1 year.",
+    "3 a year for 2 years is not enough. The 2-year criterion needs 5 or more each year.",
+    "6 episodes in a year is close, but the 1-year threshold is 7.",
+    "",
+    "2 a year for 3 years is below the 3-year criterion of 3 or more each year."
+  ],
+  key:"SIGN tonsillectomy criteria (7–5–3): 7 or more disabling episodes in 1 year, 5 or more a year for 2 years, or 3 or more a year for 3 years.",
   ref:"SIGN 117 Management of sore throat and indications for tonsillectomy"
 }
 ]);
