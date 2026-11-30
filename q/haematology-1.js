@@ -680,7 +680,7 @@ addBatch("Haematology", [
   answer:1,
   explain:[
     "Neutropenic sepsis: a neutrophil count of 0.5 x 10^9/L or lower with a temperature above 38°C or other signs or symptoms of sepsis, in a person having anticancer treatment.",
-    "NICE NG151: treat suspected neutropenic sepsis as an acute medical emergency. Offer empirical antibiotic therapy immediately, within 1 hour of presentation, without waiting for the neutrophil count.",
+    "NICE CG151: treat suspected neutropenic sepsis as an acute medical emergency. Offer empirical antibiotic therapy immediately, within 1 hour of presentation, without waiting for the neutrophil count.",
     "First-line: IV piperacillin with tazobactam monotherapy (unless local microbiology indicates otherwise). Don't routinely add an aminoglycoside.",
     "Take blood cultures (peripheral and from any central line), FBC, U&E, LFTs, CRP and lactate, before antibiotics if this doesn't delay them. Assess severity with a validated score (e.g. MASCC). Low-risk patients may switch to oral outpatient treatment.",
     "Don't routinely offer G-CSF for treatment. Some regimens use primary prophylaxis."
@@ -693,7 +693,7 @@ addBatch("Haematology", [
     "G-CSF isn't a substitute for antibiotics."
   ],
   key:"Fever after chemotherapy means suspected neutropenic sepsis: IV piperacillin with tazobactam within 1 hour, without waiting for the neutrophil count.",
-  ref:"NICE NG151 Neutropenic sepsis: prevention and management in people with cancer (updated 2020)"
+  ref:"NICE CG151 Neutropenic sepsis: prevention and management in people with cancer"
 },
 {
   topic:"Acute haemolytic transfusion reaction",
