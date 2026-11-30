@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>UKMLA Revision – ENT, Neurology, Neurosurgery, Ophthalmology</title>
+<style>
+  :root{
+    --bg:#f6f7f9; --card:#fff; --ink:#1c2230; --muted:#5d6678; --line:#e2e5eb;
+    --accent:#2f5bd3; --good:#1f8a4c; --goodbg:#e8f6ee; --bad:#c0392b; --badbg:#fbecea;
+  }
+  @media (prefers-color-scheme: dark){
+    :root{--bg:#12151b;--card:#1b2029;--ink:#e8ebf1;--muted:#9aa3b5;--line:#2c3340;
+      --accent:#7d9cff;--good:#5fd08e;--goodbg:#173325;--bad:#ff7d6e;--badbg:#3a1d1a;}
+  }
+  *{box-sizing:border-box}
+  body{margin:0;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+    background:var(--bg);color:var(--ink);line-height:1.55}
+  .wrap{max-width:760px;margin:0 auto;padding:24px 16px 64px}
+  header h1{font-size:1.35rem;margin:0 0 4px}
+  header p{margin:0;color:var(--muted);font-size:.92rem}
+  .bar{height:6px;background:var(--line);border-radius:99px;margin:18px 0 22px;overflow:hidden}
+  .bar>div{height:100%;background:var(--accent);width:0;transition:width .3s}
+  .card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:22px}
+  .meta{display:flex;justify-content:space-between;font-size:.82rem;color:var(--muted);margin-bottom:10px}
+  .tag{background:var(--bg);border:1px solid var(--line);padding:2px 10px;border-radius:99px}
+  .stem{font-size:1rem;margin:0 0 14px}
+  .lead{font-weight:600;margin:0 0 14px}
+  .opt{display:flex;gap:12px;width:100%;text-align:left;font:inherit;color:inherit;background:var(--card);
+    border:1px solid var(--line);border-radius:10px;padding:12px 14px;margin-bottom:9px;cursor:pointer}
+  .opt:hover:not(:disabled){border-color:var(--accent)}
+  .opt b{min-width:1.2em}
+  .opt.correct{border-color:var(--good);background:var(--goodbg)}
+  .opt.wrong{border-color:var(--bad);background:var(--badbg)}
+  .opt:disabled{cursor:default}
+  .expl{margin-top:16px;border-top:1px solid var(--line);padding-top:14px;display:none}
+  .expl.show{display:block}
+  .verdict{font-weight:700;margin:0 0 6px}
+  .verdict.good{color:var(--good)} .verdict.bad{color:var(--bad)}
+  .expl ul{padding-left:20px;margin:8px 0}
+  .ref{font-size:.82rem;color:var(--muted);margin-top:10px}
+  .actions{display:flex;justify-content:flex-end;margin-top:16px}
+  .btn{font:inherit;background:var(--accent);color:#fff;border:0;border-radius:10px;padding:10px 18px;cursor:pointer}
+  .btn.ghost{background:transparent;color:var(--accent);border:1px solid var(--accent)}
+  .sel{width:100%;font:inherit;color:inherit;background:var(--card);border:1px solid var(--line);border-radius:10px;padding:10px 12px}
+  .chk{display:flex;gap:8px;align-items:center;margin-top:12px;font-size:.92rem;color:var(--muted)}
+  table{width:100%;border-collapse:collapse;margin:14px 0}
+  td,th{padding:8px;border-bottom:1px solid var(--line);text-align:left}
+  .big{font-size:2.2rem;font-weight:700;margin:4px 0}
+  .review{margin-top:10px;font-size:.92rem}
+  .review li{margin-bottom:6px}
+  footer{margin-top:28px;font-size:.78rem;color:var(--muted)}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <h1>UKMLA revision: ENT · Neurology · Neurosurgery · Ophthalmology</h1>
+    <p>Single best answer questions with an explanation and guideline source after each one. Pick a topic or do them all.</p>
+  </header>
+  <div class="bar"><div id="prog"></div></div>
+  <main id="app"></main>
+  <footer>Original questions written for revision, based on current NICE guidance, CKS, SIGN and UK national pathways (checked November 2026). Always confirm against current local protocols.</footer>
+</div>
+
+<script>
+const QUESTIONS = [];
+function addBatch(specialty, list){ list.forEach(q=>{ q.specialty = q.specialty || specialty; if (q.answer === undefined) q.answer = 0; QUESTIONS.push(q); }); }
+function shuffled(n){ const a=[...Array(n).keys()]; for(let j=n-1;j>0;j--){const r=Math.floor(Math.random()*(j+1));[a[j],a[r]]=[a[r],a[j]];} return a; }
+
+const L = "ABCDE";
+let set = [], i = 0, score = 0, answers = [];
+const app = document.getElementById("app");
+const prog = document.getElementById("prog");
+
+function esc(s){return s.replace(/[&<>]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;"}[c]));}
+function uniq(a){return [...new Set(a)];}
+
+function start(){
+  prog.style.width = "0%";
+  const specs = uniq(QUESTIONS.map(q=>q.specialty));
+  const tops = uniq(QUESTIONS.map(q=>q.topic));
+  const n = f => QUESTIONS.filter(f).length;
+  app.innerHTML = `
+    <div class="card">
+      <p class="lead" style="margin-bottom:8px">Choose what to practise</p>
+      <select id="pick" class="sel">
+        <option value="all">All questions (${QUESTIONS.length})</option>
+        <optgroup label="By specialty">${specs.map(s=>`<option value="s:${s}">${s} (${n(q=>q.specialty===s)})</option>`).join("")}</optgroup>
+        <optgroup label="By topic">${tops.map(t=>`<option value="t:${t}">${t} (${n(q=>q.topic===t)})</option>`).join("")}</optgroup>
+      </select>
+      <label class="chk"><input type="checkbox" id="shuf" checked> Shuffle question order</label>
+      <div class="actions"><button class="btn" id="go">Start</button></div>
+    </div>`;
+  document.getElementById("go").onclick = ()=>{
+    const v = document.getElementById("pick").value;
+    set = v==="all" ? QUESTIONS.slice()
+        : v.startsWith("s:") ? QUESTIONS.filter(q=>q.specialty===v.slice(2))
+        : QUESTIONS.filter(q=>q.topic===v.slice(2));
+    if (document.getElementById("shuf").checked){
+      for (let j=set.length-1;j>0;j--){const r=Math.floor(Math.random()*(j+1));[set[j],set[r]]=[set[r],set[j]];}
+    }
+    i=0; score=0; answers=[]; render();
+  };
+}
+
+function render(){
+  prog.style.width = (i / set.length * 100) + "%";
+  if (i >= set.length) return results();
+  const q = set[i];
+  q._order = shuffled(q.options.length);
+  app.innerHTML = `
+    <div class="card">
+      <div class="meta"><span>Question ${i+1} of ${set.length}</span><span class="tag">${q.specialty} · ${q.topic}</span></div>
+      <p class="stem">${esc(q.stem)}</p>
+      <p class="lead">${esc(q.lead)}</p>
+      <div id="opts">${q._order.map((oi,k)=>`<button class="opt" data-k="${oi}"><b>${L[k]}</b><span>${esc(q.options[oi])}</span></button>`).join("")}</div>
+      <div class="expl" id="expl"></div>
+      <div class="actions" id="actions"></div>
+    </div>`;
+  document.querySelectorAll(".opt").forEach(b=>b.onclick=()=>choose(+b.dataset.k));
+}
+
+function choose(k){
+  const q = set[i], ok = k === q.answer;
+  if (ok) score++;
+  answers.push({k, ok});
+  document.querySelectorAll(".opt").forEach(b=>{
+    const oi = +b.dataset.k;
+    b.disabled = true;
+    if (oi === q.answer) b.classList.add("correct");
+    else if (oi === k) b.classList.add("wrong");
+  });
+  const e = document.getElementById("expl");
+  e.innerHTML = `<p class="verdict ${ok?"good":"bad"}">${ok?"Correct":"Incorrect – the answer is "+L[q._order.indexOf(q.answer)]}</p>
+    <ul>${q.explain.map(x=>`<li>${esc(x)}</li>`).join("")}</ul>
+    <div class="ref">Source: ${esc(q.ref)}</div>`;
+  e.classList.add("show");
+  const a = document.getElementById("actions");
+  a.innerHTML = `<button class="btn">${i+1<set.length?"Next question":"See results"}</button>`;
+  a.firstChild.onclick = ()=>{ i++; render(); window.scrollTo(0,0); };
+}
+
+function results(){
+  const by = {};
+  set.forEach((q,idx)=>{
+    by[q.topic] = by[q.topic] || {c:0,t:0};
+    by[q.topic].t++; if (answers[idx] && answers[idx].ok) by[q.topic].c++;
+  });
+  const wrongIdx = set.map((q,idx)=>idx).filter(idx=>!answers[idx].ok);
+  app.innerHTML = `
+    <div class="card">
+      <p style="margin:0;color:var(--muted)">Your score</p>
+      <p class="big">${score} / ${set.length}</p>
+      <table><tr><th>Topic</th><th>Score</th></tr>
+        ${Object.entries(by).map(([s,v])=>`<tr><td>${s}</td><td>${v.c} / ${v.t}</td></tr>`).join("")}
+      </table>
+      ${wrongIdx.length?`<p style="font-weight:600;margin-bottom:4px">To review</p>
+        <ol class="review">${wrongIdx.map(idx=>`<li>${esc(set[idx].topic)}: ${esc(set[idx].options[set[idx].answer])}</li>`).join("")}</ol>`:"<p>Full marks!</p>"}
+      <div class="actions" style="gap:8px">
+        ${wrongIdx.length?`<button class="btn ghost" id="redo">Retry wrong ones</button>`:""}
+        <button class="btn" id="again">Choose another set</button>
+      </div>
+    </div>`;
+  document.getElementById("again").onclick = start;
+  if (wrongIdx.length) document.getElementById("redo").onclick = ()=>{
+    set = wrongIdx.map(idx=>set[idx]); i=0; score=0; answers=[]; render();
+  };
+}
+
+function loadAll(){
+  app.innerHTML = '<div class="card">Loading questions…</div>';
+  fetch("q/manifest.json",{cache:"no-store"}).then(r=>r.json()).then(files=>{
+    const next = k => {
+      if (k >= files.length) return start();
+      const s = document.createElement("script");
+      s.src = "q/" + files[k] + "?v=" + Date.now();
+      s.onload = () => next(k+1);
+      s.onerror = () => next(k+1);
+      document.body.appendChild(s);
+    };
+    next(0);
+  }).catch(()=>{ app.innerHTML = '<div class="card">Could not load questions. Refresh to try again.</div>'; });
+}
+
+loadAll();
+</script>
+</body>
+</html>
