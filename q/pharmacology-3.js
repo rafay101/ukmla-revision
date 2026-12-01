@@ -203,33 +203,33 @@ addBatch("Pharmacology", [
   ref:"NICE NG71 Parkinson's disease in adults; MHRA Drug Safety Update on domperidone (2014)"
 },
 {
-  topic:"Metoclopramide: acute dystonic reaction",
-  stem:"A 19-year-old woman was given IV metoclopramide 10 mg in the emergency department for vomiting with gastroenteritis. Two hours later her neck twists to one side, her eyes roll upwards and she can't close her mouth. She is fully alert and distressed. Temperature is 37.1°C, HR 98/min and BP 122/76 mmHg.",
-  lead:"What is the most appropriate treatment?",
+  topic:"Tramadol: provoking seizures in epilepsy",
+  stem:"A 46-year-old man with epilepsy, seizure-free for 3 years on lamotrigine 150 mg twice daily, is brought in after a witnessed generalised tonic-clonic seizure. Eight days ago his GP started naproxen 500 mg twice daily and omeprazole 20 mg daily for sciatica, and replaced co-codamol, which wasn't helping, with tramadol 100 mg four times daily. He says he has taken all his tablets as prescribed, and he hasn't drunk alcohol or lost sleep. Glucose, sodium and calcium are normal.",
+  lead:"What is the most likely cause of the seizure?",
   options:[
-    "IV lorazepam alone",
-    "Oral levodopa",
-    "IV procyclidine",
-    "Dantrolene",
-    "Urgent CT head"
+    "Naproxen reducing lamotrigine levels",
+    "Omeprazole reducing lamotrigine absorption",
+    "Tramadol lowering the seizure threshold",
+    "Withdrawal from codeine",
+    "Hyponatraemia from naproxen"
   ],
   answer:2,
   explain:[
-    "This is an acute dystonic reaction: sustained involuntary muscle spasms (torticollis, oculogyric crisis, trismus, tongue protrusion) within hours to days of starting a dopamine antagonist. It's more common in young people, especially women, and with high-potency antipsychotics.",
-    "Treat with an antimuscarinic: procyclidine 5-10 mg IV or IM (repeated after 20 minutes if needed), which usually works within minutes. Benzatropine is an alternative. Then stop the causative drug.",
-    "MHRA (2013): because of the risk of neurological side effects, metoclopramide should be used only short term (up to 5 days), at up to 10 mg three times a day in adults, and only as a second-line option in under-18s.",
-    "Other extrapyramidal effects of dopamine antagonists: akathisia (restlessness, days to weeks), drug-induced parkinsonism (weeks to months) and tardive dyskinesia (months to years, may be irreversible).",
-    "Distinguish from neuroleptic malignant syndrome, which causes fever, rigidity, autonomic instability, altered consciousness and a raised CK."
+    "Tramadol lowers the seizure threshold. Seizures can occur even at licensed doses (up to 400 mg a day), and the risk is higher at high doses, in people with epilepsy, and with other drugs that lower the threshold, such as SSRIs, tricyclic antidepressants, antipsychotics and bupropion.",
+    "The BNF advises caution with tramadol in epilepsy and avoiding it if epilepsy isn't controlled. Tramadol is also serotonergic, so with SSRIs, SNRIs or MAOIs it risks serotonin syndrome as well as seizures.",
+    "Here, stop the tramadol, confirm adherence to lamotrigine and review his sciatica analgesia in line with NICE NG59: an NSAID with gastroprotection for the shortest time possible, and no opioids for chronic sciatica.",
+    "Lamotrigine levels are lowered by oestrogen-containing contraceptives, carbamazepine, phenytoin and rifampicin, and raised by valproate. NSAIDs and PPIs don't have a clinically important effect.",
+    "After any seizure, advise him to stop driving and to tell the DVLA, which decides how long he must stay off the road."
   ],
   why:[
-    "Benzodiazepines can help but aren't first line; an antimuscarinic treats the cause quickly.",
-    "Levodopa isn't used for acute dystonia.",
+    "NSAIDs don't have a clinically important effect on lamotrigine levels.",
+    "PPIs don't significantly affect lamotrigine absorption.",
     "",
-    "Dantrolene is used for malignant hyperthermia and sometimes NMS, not for an acute dystonia.",
-    "The timing after metoclopramide and the classic features don't need imaging."
+    "Codeine was replaced by another opioid, so he isn't in opioid withdrawal, which doesn't typically cause seizures anyway.",
+    "His sodium is normal, and naproxen rarely causes hyponatraemia."
   ],
-  key:"Acute dystonia after metoclopramide or an antipsychotic: IV or IM procyclidine. Metoclopramide is limited to 5 days at up to 10 mg three times daily.",
-  ref:"BNF metoclopramide and procyclidine; MHRA Drug Safety Update on metoclopramide (2013)"
+  key:"Tramadol lowers the seizure threshold: use it with caution in epilepsy, and be wary with SSRIs, tricyclics or antipsychotics, which add to the seizure and serotonin syndrome risk.",
+  ref:"BNF tramadol; NICE NG59 Low back pain and sciatica in over 16s; DVLA Assessing fitness to drive"
 },
 {
   topic:"Choosing an antibiotic from culture sensitivities",
@@ -696,32 +696,32 @@ addBatch("Pharmacology", [
   ref:"BNF alendronic acid; NICE CKS Osteoporosis: prevention of fragility fractures"
 },
 {
-  topic:"Levothyroxine absorption: calcium and iron",
-  stem:"A 63-year-old woman with primary hypothyroidism has been stable on levothyroxine 100 micrograms daily for 5 years, with a normal TSH. Three months ago she started calcium carbonate with vitamin D for osteoporosis and ferrous sulfate for iron deficiency. She now feels tired and cold, and her TSH is 9.8 mU/L. She takes all her tablets together with breakfast every morning.",
-  lead:"What is the most appropriate next step?",
+  topic:"Gravity infusion: calculating drops per minute",
+  stem:"A 58-year-old man on a surgical ward is prescribed 1 litre of 0.9% sodium chloride over 8 hours. No volumetric infusion pump is free, so the nurse asks you to work out the rate for a standard (non-blood) gravity giving set, which delivers 20 drops/mL.",
+  lead:"What rate should the infusion be set at?",
   options:[
-    "Increase levothyroxine to 150 micrograms daily straight away",
-    "Advise taking levothyroxine on an empty stomach, separated from calcium and iron by at least 4 hours, then recheck TSH in 6-8 weeks",
-    "Switch to liothyronine",
-    "Stop the calcium and vitamin D permanently",
-    "Refer urgently to endocrinology"
+    "21 drops per minute",
+    "42 drops per minute",
+    "83 drops per minute",
+    "125 drops per minute",
+    "31 drops per minute"
   ],
   answer:1,
   explain:[
-    "Calcium salts, iron, antacids (aluminium or magnesium), PPIs, sucralfate, bile acid sequestrants and soya reduce levothyroxine absorption from the gut. Taking them together, especially with food, can cause a rising TSH.",
-    "Advise taking levothyroxine at the same time each day on an empty stomach, ideally 30-60 minutes before breakfast or other drinks, and separating it from calcium and iron by at least 4 hours. Some people take levothyroxine at bedtime instead.",
-    "Recheck TSH 6-8 weeks after any change in how levothyroxine is taken or its dose, as it takes that long to reach a new steady state.",
-    "If TSH stays raised despite correct timing and adherence, increase levothyroxine in steps of 25-50 micrograms. Other causes of a rising TSH include poor adherence, enzyme inducers (carbamazepine, phenytoin, rifampicin), coeliac disease, weight gain and pregnancy.",
-    "Overtreatment (suppressed TSH) raises the risk of AF and osteoporosis, which matters in this woman with osteoporosis."
+    "First work out the rate in mL/h: 1,000 mL over 8 hours is 125 mL/h.",
+    "Drops per minute = (mL/h x drops per mL) / 60 = (125 x 20) / 60 = 41.7, so set about 42 drops per minute. In one step: (volume in mL x drop factor) / (time in minutes) = (1,000 x 20) / 480.",
+    "Drop factors: a standard crystalloid giving set delivers 20 drops/mL, a blood giving set 15 drops/mL and a paediatric microdrip (burette) set 60 drops/mL, where drops per minute equal mL/h.",
+    "Gravity infusions are less accurate than pumps, as the rate drifts with bag height, patient position and cannula patency. Check the rate regularly, and use a volumetric pump for drugs, potassium-containing fluids, children and people at risk of fluid overload, such as those with heart failure or renal impairment.",
+    "Check the prescription against NICE CG174: routine maintenance is 25-30 mL/kg/day of water with about 1 mmol/kg/day each of sodium, potassium and chloride and 50-100 g/day of glucose, and fluid status and electrolytes should be reassessed at least daily."
   ],
   why:[
-    "Increasing the dose without fixing the timing could cause overtreatment once the interaction is corrected.",
+    "This is half the correct rate: the litre would take about 16 hours.",
     "",
-    "Liothyronine isn't indicated, and isn't routinely recommended by NICE for hypothyroidism.",
-    "She needs calcium and vitamin D for osteoporosis; separating the doses solves the problem.",
-    "This is a common interaction that can be managed in primary care."
+    "This would give the litre over about 4 hours, twice as fast as prescribed.",
+    "125 is the rate in mL/h, not drops per minute; at 125 drops per minute the litre would run in under 3 hours.",
+    "31 drops per minute is the rate using a blood giving set's drop factor of 15 drops/mL."
   ],
-  key:"Calcium and iron reduce levothyroxine absorption: take levothyroxine on an empty stomach, at least 4 hours apart from them, and recheck TSH after 6-8 weeks.",
-  ref:"NICE NG145 Thyroid disease: assessment and management; BNF levothyroxine interactions"
+  key:"Drops per minute = (volume in mL x drop factor) / (time in minutes). Crystalloid sets give 20 drops/mL and blood sets 15 drops/mL, so 1 litre over 8 hours is about 42 drops per minute.",
+  ref:"NICE CG174 Intravenous fluid therapy in adults in hospital"
 }
 ]);

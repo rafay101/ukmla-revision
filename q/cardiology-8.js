@@ -58,33 +58,33 @@ addBatch("Cardiology", [
   ref:"NICE NG238 Cardiovascular disease: risk assessment and reduction, including lipid modification"
 },
 {
-  topic:"CKD with heavy albuminuria: blood pressure target",
-  stem:"A 47-year-old man with IgA nephropathy is reviewed in clinic. His eGFR is 52 mL/min/1.73 m2 and his urine ACR is 85 mg/mmol. He doesn't have diabetes. He takes ramipril 10 mg daily. His average clinic blood pressure over the last 3 visits is 136/84 mmHg. Potassium is 4.8 mmol/L.",
-  lead:"What clinic blood pressure target should he be treated to?",
+  topic:"Type 1 diabetes: offering a statin for primary prevention",
+  stem:"A 35-year-old man has had type 1 diabetes since the age of 12. He has no history of cardiovascular disease, doesn't smoke and has a BMI of 24 kg/m2. BP is 126/78 mmHg, HbA1c 58 mmol/mol, eGFR above 90 mL/min/1.73 m2 and urine ACR 1.2 mg/mmol. Total cholesterol is 5.4 mmol/L, HDL 1.5 mmol/L and non-HDL cholesterol 3.9 mmol/L. An online QRISK3 calculation gives a 10-year risk of 3%.",
+  lead:"What is the most appropriate lipid management?",
   options:[
-    "Below 150/90 mmHg",
-    "Below 140/90 mmHg",
-    "Below 130/80 mmHg",
-    "Below 120/70 mmHg",
-    "Below 135/85 mmHg"
+    "No statin, as his QRISK3 is below 10%",
+    "Defer a statin until he is 40",
+    "Offer atorvastatin 20 mg daily",
+    "Offer atorvastatin 80 mg daily",
+    "Offer ezetimibe 10 mg daily"
   ],
   answer:2,
   explain:[
-    "NICE sets the BP target in CKD by the degree of albuminuria. With an ACR under 70 mg/mmol, aim for a clinic systolic BP below 140 mmHg (target range 120-139) and diastolic below 90 mmHg.",
-    "With an ACR of 70 mg/mmol or more, as here, aim for a clinic systolic BP below 130 mmHg (target range 120-129) and diastolic below 80 mmHg. Tighter control slows the progression of proteinuric kidney disease.",
-    "An ACE inhibitor or ARB (titrated to the highest licensed dose tolerated) is first-line in CKD with an ACR of 3 mg/mmol or more and hypertension, or an ACR of 30 or more regardless of BP. Don't combine an ACE inhibitor with an ARB.",
-    "Check potassium and eGFR before and 1-2 weeks after starting or changing the dose. Don't change the dose if eGFR falls by less than 25% (or creatinine rises by less than 30%); stop if potassium rises above 6.0 mmol/L.",
-    "NICE also recommends considering an SGLT2 inhibitor (dapagliflozin or empagliflozin) as an add-on for adults with CKD and an ACR of 22.6 mg/mmol or more who are on an optimised ACE inhibitor or ARB, within the eGFR limits of the technology appraisals."
+    "QRISK3 underestimates cardiovascular risk in type 1 diabetes, so NICE advises against using it to decide on a statin in this group (as in CKD, familial hypercholesterolaemia and established CVD).",
+    "NICE NG238: offer a statin for primary prevention to adults with type 1 diabetes who are older than 40, or have had diabetes for more than 10 years, or have established nephropathy, or have other CVD risk factors. He has had diabetes for 23 years, so a statin should be offered. Consider a statin for all other adults with type 1 diabetes.",
+    "The recommended statin is atorvastatin 20 mg daily for primary prevention. Before starting, check lipids, HbA1c, renal function, TSH and transaminases (ALT or AST), and creatine kinase if there are unexplained muscle symptoms.",
+    "Recheck a full lipid profile at 3 months, aiming for a reduction in non-HDL cholesterol of more than 40%. If it isn't achieved, check adherence and timing, then consider increasing the dose. Repeat ALT or AST within 3 months and at 12 months.",
+    "Address other risk factors too: smoking, BP (target in type 1 diabetes below 135/85 mmHg, or below 130/80 mmHg with albuminuria or 2 or more features of metabolic syndrome), glycaemic control, and urine ACR every year."
   ],
   why:[
-    "Below 150/90 mmHg is the clinic target for people aged 80 and over with hypertension, not for proteinuric CKD.",
-    "Below 140/90 mmHg applies to CKD with an ACR under 70 mg/mmol.",
+    "QRISK3 underestimates risk in type 1 diabetes and shouldn't be used to decide on a statin.",
+    "Age over 40 is only one criterion; having diabetes for more than 10 years is enough on its own.",
     "",
-    "NICE gives a lower limit of 120 mmHg systolic; pushing below this isn't recommended.",
-    "135/85 mmHg is the ambulatory/home threshold for stage 1 hypertension, not a CKD clinic target."
+    "Atorvastatin 80 mg is the secondary prevention dose, not the starting dose for primary prevention.",
+    "Ezetimibe is for people who can't take a statin or who need further lowering on one, not first-line."
   ],
-  key:"In CKD, aim for a clinic BP below 140/90 if ACR is under 70 mg/mmol, and below 130/80 if ACR is 70 mg/mmol or more (systolic not below 120).",
-  ref:"NICE NG203 Chronic kidney disease: assessment and management"
+  key:"Don't use QRISK3 in type 1 diabetes. Offer atorvastatin 20 mg if they are over 40, have had diabetes for more than 10 years, or have nephropathy or other CVD risk factors.",
+  ref:"NICE NG238 Cardiovascular disease: risk assessment and reduction, including lipid modification; NICE NG17 Type 1 diabetes in adults"
 },
 {
   topic:"Severe hypertension without target organ damage",

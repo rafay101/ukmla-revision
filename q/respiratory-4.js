@@ -464,33 +464,33 @@ addBatch("Respiratory", [
   ref:"ESC/ERS guidelines on pulmonary hypertension (2022); ESC guideline on acute pulmonary embolism (2019); NICE NG158"
 },
 {
-  topic:"Bilateral pleural effusions in heart failure",
-  stem:"A 79-year-old man with known heart failure with reduced ejection fraction is admitted with worsening breathlessness and ankle swelling after running out of his furosemide. He is afebrile, with no chest pain. Chest X-ray shows cardiomegaly and bilateral, roughly equal, small to moderate pleural effusions. NT-proBNP is markedly raised.",
-  lead:"What is the most appropriate management of the effusions?",
+  topic:"Rheumatoid pleural effusion: very low pleural glucose",
+  stem:"A 64-year-old man with long-standing seropositive rheumatoid arthritis and nodules over both elbows has had increasing breathlessness for 6 weeks. He has had no fever, cough, night sweats or weight loss, has never smoked and has never worked with asbestos. Chest X-ray shows a moderate right pleural effusion. Diagnostic aspiration gives turbid yellow fluid: protein 52 g/L (serum 70 g/L), LDH 1,450 IU/L (serum 210 IU/L), glucose 0.9 mmol/L (serum 5.6 mmol/L) and pH 7.18. Gram stain and culture are negative and cytology shows no malignant cells. Serum CRP is 18 mg/L.",
+  lead:"What is the most likely cause of the effusion?",
   options:[
-    "Treat the heart failure with IV diuretics and monitor; aspirate only if the effusions are atypical or don't respond",
-    "Diagnostic aspiration of both effusions before starting diuretics",
-    "Insert bilateral chest drains",
-    "CT-guided pleural biopsy",
-    "Talc pleurodesis"
+    "Rheumatoid pleurisy",
+    "Parapneumonic effusion progressing to empyema",
+    "Tuberculous pleural effusion",
+    "Malignant mesothelioma",
+    "Heart failure"
   ],
   answer:0,
   explain:[
-    "Heart failure is the commonest cause of pleural effusion. The effusions are transudates, usually bilateral (often slightly larger on the right), and resolve with treatment of the heart failure.",
-    "BTS pleural guidance: when the clinical picture strongly suggests a transudate, such as bilateral effusions in decompensated heart failure, treat the underlying cause rather than performing diagnostic aspiration.",
-    "Consider diagnostic pleural aspiration if the effusions are atypical: markedly unequal or unilateral, associated with fever, pleuritic chest pain or weight loss, or failing to resolve with diuretic treatment. In that case, use Light's criteria and an NT-proBNP in pleural fluid can help confirm a cardiac cause.",
-    "Large symptomatic effusions may occasionally need therapeutic aspiration for breathlessness, but chest drains, biopsy and pleurodesis aren't indicated for heart failure effusions.",
-    "Optimise heart failure treatment: IV loop diuretic, daily weights and fluid balance, then restart and titrate disease-modifying drugs."
+    "This is an exudate by Light's criteria (pleural to serum protein ratio above 0.5 and LDH ratio above 0.6). A very low pleural glucose (often under 1.6 mmol/L), a low pH and a very high LDH in a man with seropositive, nodular rheumatoid arthritis and no features of infection point to rheumatoid pleurisy.",
+    "Rheumatoid effusions are more common in men and in people with subcutaneous nodules, and are usually unilateral. Long-standing effusions can become pseudochylous, looking milky because of cholesterol crystals.",
+    "The main alternative with this biochemistry is pleural infection, which also lowers glucose and pH. Look for fever, a high CRP, pneumonia on imaging and organisms on Gram stain or culture. BTS advises chest drainage for a suspected infected effusion with pH below 7.2, so the clinical picture matters.",
+    "Other causes of a low pleural glucose include tuberculosis, malignancy (including mesothelioma) and, less often, lupus. Send fluid for AFB smear and culture as well as cytology, and arrange CT and pleural biopsy if the diagnosis is still uncertain.",
+    "Management: optimise treatment of the arthritis with the rheumatology team and aspirate for breathlessness. Persistent effusions can thicken the pleura and trap the lung, which occasionally needs surgical decortication."
   ],
   why:[
     "",
-    "Typical bilateral effusions in decompensated heart failure don't need diagnostic aspiration.",
-    "Chest drains aren't indicated and risk complications.",
-    "Biopsy is for suspected malignancy or TB, not heart failure.",
-    "Pleurodesis is for recurrent malignant effusions."
+    "Empyema also causes a low glucose and pH, but he has no fever, the CRP is only mildly raised and Gram stain and culture are negative.",
+    "TB can lower pleural glucose, but he has no fever, sweats or weight loss, and the very low glucose with nodular RA fits rheumatoid pleurisy better.",
+    "Mesothelioma is unlikely without asbestos exposure or weight loss, and cytology is negative.",
+    "Heart failure causes a transudate, usually bilateral, not an exudate."
   ],
-  key:"Bilateral effusions in decompensated heart failure: treat the heart failure (diuretics) and don't tap. Aspirate only if atypical (unilateral, fever, pain) or not resolving.",
-  ref:"BTS Clinical Statement on pleural procedures and BTS guideline for pleural disease (2023)"
+  key:"A unilateral exudate with very low glucose, low pH and very high LDH in a man with nodular seropositive RA and no signs of infection: rheumatoid pleurisy. Always exclude infection, TB and malignancy first.",
+  ref:"BTS guideline for pleural disease (2023); NICE CKS Rheumatoid arthritis"
 },
 {
   topic:"Primary ciliary dyskinesia",
